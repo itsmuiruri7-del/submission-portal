@@ -6,7 +6,7 @@ generator client {
 }
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   // Use a direct SQLite file URL to avoid config-time env loading issues in dev
   url      = "file:./dev.db"
 }
