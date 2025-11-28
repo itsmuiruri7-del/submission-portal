@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 e3bf6fffbe445d06076a4bb2294515c5b4116c53 Its-jj606 <findyourwayjj@gmail.com> 1763933601 +0300	commit (initial): Finalize: set site name to EDU_Platform; apply final defaults and build fixes
+e3bf6fffbe445d06076a4bb2294515c5b4116c53 f3e894f500cd13c2b3a2d58feee59c0d9085ea41 Its-jj606 <findyourwayjj@gmail.com> 1763934680 +0300	commit: Update submodule: frontend changes (footer + layout + login)
+f3e894f500cd13c2b3a2d58feee59c0d9085ea41 db049b963ea36a462d8ed177adb6a4e6341506ea Its-jj606 <findyourwayjj@gmail.com> 1763935384 +0300	commit: Server-theme: inject CSS vars on server; FooterBar -> server component
+db049b963ea36a462d8ed177adb6a4e6341506ea 6040b2713a89649be5a1b7a7cc82fadf8388f414 Its-jj606 <findyourwayjj@gmail.com> 1764053668 +0300	commit: Enforce JWT_SECRET, fix frontend lint/errors, add CORS and structured logging, hosting checklist updates
+6040b2713a89649be5a1b7a7cc82fadf8388f414 1f03d67a9aea3b7e44042dd2d2af0e978e7d516d Its-jj606 <findyourwayjj@gmail.com> 1764054633 +0300	commit: Fix build errors, update HOSTING_CHECKLIST with Postgres and S3 migration steps
+1f03d67a9aea3b7e44042dd2d2af0e978e7d516d fcbee76600d3847de0f97aafc317c0aa79e337fc Its-jj606 <findyourwayjj@gmail.com> 1764055060 +0300	commit: Convert backend from CommonJS to ESM modules
+fcbee76600d3847de0f97aafc317c0aa79e337fc dc51699f46bb2616b1e877c08ac370ab92baddba Its-jj606 <findyourwayjj@gmail.com> 1764055335 +0300	commit: Fix hydration mismatch in MainNavbar component
+dc51699f46bb2616b1e877c08ac370ab92baddba 2c445f172a61b7a9e779fd4af430894c2f82e165 Its-jj606 <findyourwayjj@gmail.com> 1764309485 +0300	commit: update.
+2c445f172a61b7a9e779fd4af430894c2f82e165 dc51699f46bb2616b1e877c08ac370ab92baddba Its-jj606 <findyourwayjj@gmail.com> 1764309578 +0300	reset: moving to HEAD~
+dc51699f46bb2616b1e877c08ac370ab92baddba 414d6a9a62207ef9a363a98254e72150b873277a Its-jj606 <findyourwayjj@gmail.com> 1764309639 +0300	commit: final commit
